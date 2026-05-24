@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap');
+
+:root {
+  --paper: hsl(42, 22%, 96%);
+  --ink: hsl(220, 15%, 12%);
+  --ink-mid: hsl(220, 10%, 32%);
+  --ink-faint: hsl(220, 8%, 62%);
+  --rule: hsl(220, 14%, 82%);
+  --primary-blue: hsl(220, 28%, 48%);
+  --accent-blue: hsl(210, 100%, 55%);
+  --toggler-bg: hsl(220, 14%, 88%);
+}
+
+[data-theme="dark"] {
+  --paper: hsl(222, 20%, 9%);
+  --ink: hsl(220, 18%, 92%);
+  --ink-mid: hsl(220, 12%, 62%);
+  --ink-faint: hsl(220, 10%, 42%);
+  --rule: hsl(220, 14%, 20%);
+  --primary-blue: hsl(220, 55%, 65%);
+  --accent-blue: hsl(210, 100%, 65%);
+  --toggler-bg: hsl(220, 14%, 18%);
+}
+
+html, body {
+  background-color: var(--paper);
+  color: var(--ink);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
